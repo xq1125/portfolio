@@ -71,10 +71,14 @@
     }
     .kicker::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--red); }
     h1 {
-      margin: 0; font-size: clamp(54px, 9vw, 126px); line-height: .84;
+      margin: 0; font-size: clamp(54px, 9vw, 126px); line-height: .9;
       letter-spacing: -.07em; font-weight: 900;
     }
-    h1 mark { background: var(--yellow); color: var(--ink); padding: 0 .06em .05em; box-decoration-break: clone; }
+    h1 mark {
+      display: inline-block;
+      background: var(--yellow); color: var(--ink);
+      padding: .01em .06em .04em; box-decoration-break: clone;
+    }
     .hero-side { padding-bottom: 8px; }
     .hero-side p { margin: 0 0 18px; max-width: 34ch; font-size: 13px; line-height: 1.85; }
     .hero-meta { display: grid; gap: 6px; font-family: var(--mono); font-size: 7.5px; color: var(--muted); letter-spacing: .03em; }
